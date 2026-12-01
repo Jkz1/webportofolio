@@ -70,5 +70,5 @@ jobs:
           key: ${{ secrets.SERVER_SSH_KEY }}
           port: 22
           script: |
-            cd /opt/portfolio-jikky
+            cd /opt/portofolio-jikky
             ./deploy.sh
